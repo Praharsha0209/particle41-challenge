@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Virtual Environments
+venv/
+.venv
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars.backup
+*.tfplan
+.terraform.lock.hcl
+crash.log
+override.tf
+*_override.tf
+
+# AWS & Credentials
+*.pem
+*.key
+*.crt
+aws-credentials
+credentials
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# Environment Variables
+.env
+.env.local
+secrets.txt
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.bak
